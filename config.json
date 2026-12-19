@@ -1,0 +1,17 @@
+{
+  "author": "Viken",
+  "canonicalSite": "https://viken.games",
+  "canonicalPathPrefix": "/blog/",
+  "mediaBasePath": "/blog/",
+  "feedTitle": "Viken - Blog",
+  "feedDescription": "Technical articles on game development, software architecture, data structures, performance and user experience.",
+  "sites": {
+    "roblox": {
+      "name": "viken.games",
+      "url": "https://viken.games"
+    },
+    "swe": {
+      "name": "Portfolio"
+    }
+  }
+}
